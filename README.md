@@ -68,15 +68,6 @@ Atuo com **segurança da informação**, unindo o lado de infraestrutura e DevOp
 
 ---
 
-### 📊 Estatísticas
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=welington2001&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=welington2001&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&locale=pt-br" />
-</div>
-
----
-
 <div align="center">
 
 ```text
